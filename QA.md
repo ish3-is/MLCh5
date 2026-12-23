@@ -15,5 +15,10 @@
 - The five mini games use compact educational datasets. Guess the Digit uses a small set of pixel patterns and Euclidean pixel distance; it is educational rather than a full OCR model.
 - The question bank has 105 distinct prompts and valid answer indices. Answer accuracy was reviewed for representative math and theory examples, but individual manual review of every prompt remains desirable.
 - Speed Challenge uses an elapsed-time clock for question advancement; browser throttling may affect exact update cadence, while elapsed time remains authoritative.
-- GitHub Pages status must be confirmed after the first deployment.
+
+## Published site
+
+- GitHub Actions run `51263899333`: completed successfully.
+- GitHub Pages: HTTP 200 at `https://ish3-is.github.io/MLCh5/`.
+- Live Chromium check at 390 px: page title and lab loaded, no page errors, no horizontal overflow.
 
