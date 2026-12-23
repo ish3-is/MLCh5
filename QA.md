@@ -1,0 +1,18 @@
+# QA report
+
+## Local verification
+
+- Production build: passed (`npm run build`).
+- Unit tests: 7 passed, 0 failed (`npm test`).
+- Chromium interface tests: 7 passed, 0 failed (`npm run test:e2e`).
+- Lint: passed with two React hook dependency warnings.
+- Viewport overflow checks: 360, 390, 768, 1024, 1440 px passed.
+- Desktop and mobile screenshots: `artifacts/desktop.png`, `artifacts/mobile.png`.
+- Visual review: RTL layout, hero scatter plot, navigation, and cards render legibly on desktop. Mobile screenshot captured for review.
+
+## Known limitations
+
+- The five mini games use compact educational datasets. Guess the Digit presents a simplified pixel example; its current answer check is fixed to the displayed digit.
+- The question bank has 105 distinct prompts and valid answer indices. Answer accuracy was reviewed for representative math and theory examples, but individual manual review of every prompt remains desirable.
+- Speed Challenge uses an elapsed-time clock for question advancement; browser throttling may affect exact update cadence, while elapsed time remains authoritative.
+- GitHub Pages status must be confirmed after the first deployment.
